@@ -10,8 +10,8 @@
     <header class="cabecera">
       <nav>
         <ul>
-          <li><a href="">Video</a></li>
-          <li><a href="">Sonido</a></li>
+          <li><a href="#video">Video</a></li>
+          <li><a href="#audio">Sonido</a></li>
         </ul>
       </nav>
     </header>
@@ -33,7 +33,7 @@
       </p>
     </section>
     <main class="global">
-      <div class="video">
+      <div class="video" id="video">
         <h1>Video</h1>
         <div class="contenedor">
           <video preload="metadata" controls>
@@ -43,7 +43,7 @@
         </div>
       </div>
 
-      <div class="audio">
+      <div class="audio" id="audio">
         <h1>Audio</h1>
         <audio preload="metadata" controls>
           <source src="media/single.mp3" type="audio/mpeg" />
