@@ -33,6 +33,7 @@ nav a{
     font-size: xx-large;
     text-decoration: none;
     font-family: var(--fuente);
+    text-transform: uppercase;
 }
 
 nav a:hover{
