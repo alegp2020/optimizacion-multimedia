@@ -1,20 +1,32 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Surf</title>
-</head>
-<body>
+  </head>
+  <body>
     <header class="cabecera">
-        <nav>
-            <h1 class="tituloPrincipal">Explorando las olas</h1>
-            <p>Siente la enerfía de las olas y descubre la emoción del surf</p>
-            <ul>
-                <li><a href="">Video</a></li>
-                <li><a href="">Sonido</a></li>
-            </ul>
-        </nav>
+      <nav>
+        <ul>
+          <li><a href="">Video</a></li>
+          <li><a href="">Sonido</a></li>
+        </ul>
+      </nav>
     </header>
-</body>
+
+    <section class="hero">
+      <video autoplay muted loop preload="metadata">
+        <source src="media/video-hero.webm" type="media/webm" />
+        <source src="media/video-hero.mp4" type="media/mp4" />
+        <h1 class="tituloHero">Explorando las olas</h1>
+        <p class="textoHero">Siente la energía de las olas y descubre la emoción del surf</p>
+      </video>
+    </section>
+    <main class="global">
+      <div class="video">
+        <h1>Video</h1>
+      </div>
+    </main>
+  </body>
 </html>
