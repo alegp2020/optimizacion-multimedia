@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Original+Surfer&display=swap');
 :root{
     --principal:#415896;
     --secundario:#416596;
@@ -6,4 +7,34 @@
     --acento:#419694;
     --texto:#FFFF;
     --textoDos:#E5EAF5;
+    --fuente:"Original Surfer", sans-serif;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+.cabecera{
+    position: absolute;
+    width: 100%;
+    padding: 20px;
+}
+
+nav ul{
+    list-style:none;
+    display: flex;
+    justify-content: flex-end;
+    flex-direction: row;
+    gap: 30px;
+}
+
+nav a{
+    color: var(--texto);
+    font-size: xx-large;
+    text-decoration: none;
+    font-family: var(--fuente);
+}
+
+nav a:hover{
+    color: var(--acento);
 }
