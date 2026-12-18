@@ -1,21 +1,26 @@
 @import url('https://fonts.googleapis.com/css2?family=Original+Surfer&display=swap');
-:root{
-    --principal:#415896;
-    --secundario:#416596;
+
+:root {
+    --principal: #415896;
+    --secundario: #416596;
     --terciario: #417696;
-    --cuarto:#418796;
-    --acento:#419694;
-    --texto:#FFFF;
-    --textoDos:#E5EAF5;
-    --fuente:"Original Surfer", sans-serif;
+    --cuarto: #418796;
+    --acento: #419694;
+    --texto: #FFFF;
+    --textoDos: #E5EAF5;
+    --fuente: "Original Surfer", sans-serif;
 }
 
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-.cabecera{
+body{
+    font-family: var(--fuente);
+    background-color: var(--principal);
+}
+.cabecera {
     margin-top: 20px;
     position: absolute;
     width: 100%;
@@ -23,15 +28,15 @@
     z-index: 10;
 }
 
-nav ul{
-    list-style:none;
+nav ul {
+    list-style: none;
     display: flex;
     justify-content: flex-end;
     flex-direction: row;
     gap: 30px;
 }
 
-nav a{
+nav a {
     color: var(--texto);
     font-size: 2rem;
     text-decoration: none;
@@ -39,14 +44,14 @@ nav a{
     text-transform: uppercase;
 }
 
-nav a:hover{
+nav a:hover {
     border: 2px solid var(--terciario);
     background-color: var(--secundario);
     border-radius: 25px;
     padding: 17px;
 }
 
-.hero{
+.hero {
     height: 100vh;
     display: flex;
     flex-direction: column;
@@ -58,7 +63,7 @@ nav a:hover{
     width: 100%;
 }
 
-.hero video{
+.hero video {
     position: absolute;
     top: 0;
     left: 0;
@@ -69,8 +74,42 @@ nav a:hover{
 }
 
 .tituloHero,
-.textoHero{
+.textoHero {
     z-index: 1;
     position: relative;
 }
 
+.tituloHero{
+    font-size: 8rem;
+    width: 60%;
+}
+
+.textoHero{
+    font-size: 4rem;
+    width: 50%;
+}
+
+.tituloAudio{
+    position: absolute;
+    font-size: 10rem;
+}
+
+.border {
+    color: black;
+    text-shadow: -1px -1px 0 white -1px 1px 0 white 1px 1px 0 white 1px -1px 0 white;
+}
+
+.wave {
+    color: #09f;
+    animation: wave 3s ease-in-out infinite;
+}
+
+@keyframes wave {
+    0%,
+    100% {
+        clip-path: polygon(0% 47%, 10% 48%, 33% 54%, 54% 60%, 70% 61%, 84% 59%, 100% 52%, 100% 100%, 0% 100%);
+    }
+    50% {
+        clip-path: polygon(0% 60%, 15% 65%, 34% 66%, 51% 62%, 67% 50%, 84% 45%, 100% 46%, 100% 100%, 0% 100%);
+    }
+}
