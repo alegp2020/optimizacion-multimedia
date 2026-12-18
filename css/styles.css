@@ -13,11 +13,14 @@
 *{
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 .cabecera{
+    margin-top: 20px;
     position: absolute;
     width: 100%;
     padding: 20px;
+    z-index: 10;
 }
 
 nav ul{
@@ -30,14 +33,17 @@ nav ul{
 
 nav a{
     color: var(--texto);
-    font-size: xx-large;
+    font-size: 2rem;
     text-decoration: none;
     font-family: var(--fuente);
     text-transform: uppercase;
 }
 
 nav a:hover{
-    color: var(--acento);
+    border: 2px solid var(--terciario);
+    background-color: var(--secundario);
+    border-radius: 25px;
+    padding: 17px;
 }
 
 .hero{
@@ -51,3 +57,13 @@ nav a:hover{
     color: var(--textoDos);
     width: 100%;
 }
+
+.hero video{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
